@@ -1,0 +1,14 @@
+native.json
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.part
+*.mp4
+*.webm
+*.mkv
+*cookie*
+session.txt
+.env*
+*.pem
+*.key

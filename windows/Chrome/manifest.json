@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "VideoLink",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0sjO94/dL12/8l4Bl8iWj5whYJV36FzT9+cbmIUEPRTYPa5ahI0yijnLdQX7l/dMtJb8me8NIO2DUkp0Yteb52KNz27GWgKXNm/Rz5eLbQOpSD99jrykBQARGEaMbYf71Whi6XZyH/VA6ddmherYURXbKhvznEppsrPqDpZHNG4mgPPLDGCF6mOVn/hJNdrp1Kc8HJHMYWtfalTVwjjDjtHJzU0NL3078vMjf65+XNfdvOooQmbUKvbKS822YJ+9HKTyKfPuK/voTB2SaILDdT2Zk1eiZvRDOaQr580OhV4AJBAAysaZ4K+ARyz5OxI8/2IqHWQByXmEx+J9nVXZRQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging"
+  ],
+  "optional_permissions": [
+    "cookies"
+  ],
+  "optional_host_permissions": [
+    "https://*.youtube.com/*",
+    "https://*.instagram.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
